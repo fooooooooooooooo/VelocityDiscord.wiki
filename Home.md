@@ -1,1 +1,1 @@
-Welcome to the VelocityDiscord wiki!
+Configuration reference [[here|Configuration]]
